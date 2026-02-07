@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thrived Kappera | Software Engineer Portfolio</title>
+    <meta name="description" content="Computer Science Graduate | Java Full Stack Developer | Cloud Certified">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Thrived<span>Kappera</span></a>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><button id="themeToggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <!-- Text Content on LEFT -->
+            <div class="hero-content">
+                <h1 class="hero-title">Hi, I'm <span class="highlight">Thrived Kappera</span></h1>
+                <h2 class="hero-subtitle">Computer Science Graduate | Software Engineer</h2>
+                <p class="hero-description">Motivated and detail-oriented Computer Science graduate with strong foundations in Software and Platform Engineering and Quality Assurance. Proficient in Java, Python, SQL, and cloud platforms.</p>
+                
+                <div class="contact-info-bar">
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+91 8688782880</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>kapperathrived2@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>India</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <a href="https://github.com/Thrived56" target="_blank">github.com/Thrived56</a>
+                    </div>
+                </div>
+                
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Hire Me
+                    </a>
+                    <a href="#projects" class="btn btn-secondary">
+                        <i class="fas fa-code"></i> View Projects
+                    </a>
+                    <a href="https://github.com/Thrived56" target="_blank" class="btn btn-outline">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                </div>
+                
+                <div class="career-objective">
+                    <h3><i class="fas fa-bullseye"></i> Career Objective</h3>
+                    <p>Seeking an Associate Software Engineer / Developer role where I can contribute to innovative projects and grow as a professional software developer.</p>
+                </div>
+            </div>
+            
+            <!-- Image + Sidebar on RIGHT -->
+            <div class="hero-right-side">
+                <!-- Profile Image at TOP -->
+                <div class="profile-section">
+                    <div class="profile-image-container">
+                        <img src="Kappera Thrived.jpeg" 
+                             alt="Thrived Kappera" 
+                             class="profile-image"
+                             onerror="this.src='https://via.placeholder.com/300x300/2563eb/ffffff?text=TK'">
+                        <div class="profile-status">
+                            <div class="status-dot"></div>
+                            <span>Available for opportunities</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Certifications & Education Below Image -->
+                <div class="hero-sidebar">
+                    <div class="certification-card">
+                        <h3><i class="fas fa-certificate"></i> Certifications</h3>
+                        <div class="cert-item">
+                            <div class="cert-badge google">GCP</div>
+                            <div>
+                                <h4>Google Associate Cloud Engineer</h4>
+                                <p class="cert-date">2024</p>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <div class="cert-badge azure">AZ</div>
+                            <div>
+                                <h4>Microsoft Azure Fundamentals (AZ-900)</h4>
+                                <p class="cert-date">2023</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="education-card">
+                        <h3><i class="fas fa-graduation-cap"></i> Quick Education</h3>
+                        <div class="edu-item">
+                            <h4>KL University, Vijayawada</h4>
+                            <p class="edu-degree">B.Tech in Computer Science and Engineering</p>
+                            <p class="edu-details">CGPA: 8.78 | 2021 - 2025</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <h2 class="section-title">Work <span class="highlight">Experience</span></h2>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">Aug 2025 – Oct 2025</div>
+                    <div class="timeline-content">
+                        <h3>Tech Talent Program Associate (Pre-Training)</h3>
+                        <h4>Revature | Virtual</h4>
+                        <ul class="timeline-list">
+                            <li>Gained hands-on experience with Java Full Stack, Spring Boot, REST APIs, SQL, and Agile methodology</li>
+                            <li>Built end-to-end mini-projects following clean code principles, debugging techniques, and unit testing practices</li>
+                            <li>Developed full-stack applications using MVC architecture</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">REST APIs</span>
+                            <span class="tech-tag">SQL</span>
+                            <span class="tech-tag">Agile</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section-title">Technical <span class="highlight">Projects</span></h2>
+            <p class="section-subtitle">Java Full Stack & Web Development Projects</p>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Website Performance Analysis Tool</h3>
+                        <div class="project-badges">
+                            <span class="badge java">Java</span>
+                            <span class="badge html">HTML</span>
+                            <span class="badge api">API</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-description">Website Performance Analysis Tool using Java, HTML, and Core Web Vitals API</p>
+                        <ul class="project-features">
+                            <li><i class="fas fa-check"></i> Assessed key performance metrics such as LCP, INP, and CLS</li>
+                            <li><i class="fas fa-check"></i> Automated performance analysis using Google PageSpeed Insights API</li>
+                            <li><i class="fas fa-check"></i> Implemented comprehensive performance reporting</li>
+                        </ul>
+                    </div>
+                    <div class="project-footer">
+                        <button class="btn-code" onclick="showProjectDetails('performance')">View Details</button>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Online Task Tracker Web Application</h3>
+                        <div class="project-badges">
+                            <span class="badge java">Java</span>
+                            <span class="badge jsp">JSP</span>
+                            <span class="badge servlet">Servlet</span>
+                            <span class="badge mysql">MySQL</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-description">Full-stack MVC task management application</p>
+                        <ul class="project-features">
+                            <li><i class="fas fa-check"></i> Built a full-stack MVC task management application</li>
+                            <li><i class="fas fa-check"></i> Implemented input validation and optimized database using normalization</li>
+                            <li><i class="fas fa-check"></i> Developed CRUD operations with proper error handling</li>
+                        </ul>
+                    </div>
+                    <div class="project-footer">
+                        <button class="btn-code" onclick="showProjectDetails('tasktracker')">View Details</button>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Student Learning Management System</h3>
+                        <div class="project-badges">
+                            <span class="badge spring">Spring Boot</span>
+                            <span class="badge mysql">MySQL</span>
+                            <span class="badge html">HTML/CSS</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-description">Learning Management System with authentication and course management</p>
+                        <ul class="project-features">
+                            <li><i class="fas fa-check"></i> Developed authentication, course management, and progress tracking features</li>
+                            <li><i class="fas fa-check"></i> Implemented role-based access control (Admin/Student)</li>
+                            <li><i class="fas fa-check"></i> Built responsive frontend with HTML/CSS</li>
+                        </ul>
+                    </div>
+                    <div class="project-footer">
+                        <button class="btn-code" onclick="showProjectDetails('lms')">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section-title">Technical <span class="highlight">Skills</span></h2>
+            
+            <div class="skills-container">
+                <div class="skills-category">
+                    <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">C</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 85%"></div>
+                            </div>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Core Java</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 90%"></div>
+                            </div>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 80%"></div>
+                            </div>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skills-category">
+                    <h3><i class="fas fa-laptop-code"></i> Web Technologies</h3>
+                    <div class="skills-tags">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">JSP</span>
+                        <span class="skill-tag">Servlet</span>
+                        <span class="skill-tag">Spring Boot</span>
+                        <span class="skill-tag">REST APIs</span>
+                    </div>
+                </div>
+                
+                <div class="skills-category">
+                    <h3><i class="fas fa-database"></i> Databases</h3>
+                    <div class="skills-tags">
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Oracle</span>
+                        <span class="skill-tag">Database Normalization</span>
+                        <span class="skill-tag">SQL Queries</span>
+                    </div>
+                </div>
+                
+                <div class="skills-category">
+                    <h3><i class="fas fa-cloud"></i> Cloud & Tools</h3>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Google Cloud Platform</span>
+                        <span class="skill-tag">Microsoft Azure</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">Agile Methodology</span>
+                        <span class="skill-tag">Unit Testing</span>
+                        <span class="skill-tag">Debugging</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education" id="education">
+        <div class="container">
+            <h2 class="section-title">Education <span class="highlight">Background</span></h2>
+            
+            <div class="education-card">
+                <div class="edu-header">
+                    <div class="edu-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div>
+                        <h3>KL University, Vijayawada</h3>
+                        <p class="edu-location">Vijayawada, Andhra Pradesh</p>
+                    </div>
+                    <div class="edu-cgpa">
+                        <span class="cgpa-badge">8.78 CGPA</span>
+                    </div>
+                </div>
+                
+                <div class="edu-body">
+                    <h4>B.Tech in Computer Science and Engineering</h4>
+                    <p class="edu-duration">August 2021 – May 2025</p>
+                    
+                    <div class="edu-achievements">
+                        <h5>Key Achievements & Activities:</h5>
+                        <ul>
+                            <li>Consistently maintained high academic performance with CGPA of 8.78</li>
+                            <li>Completed multiple software development projects as part of curriculum</li>
+                            <li>Active participation in technical workshops and coding competitions</li>
+                            <li>Earned cloud certifications alongside academic studies</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Available for Opportunities</h3>
+                    <p>Open to Associate Software Engineer / Developer roles. Let's build something amazing together!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+918688782880">+91 8688782880</a>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:kapperathrived2@gmail.com">kapperathrived2@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fab fa-github"></i>
+                            <div>
+                                <h4>GitHub</h4>
+                                <a href="https://github.com/Thrived56" target="_blank">github.com/Thrived56</a>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <h3>Send a Message</h3>
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="text" id="subject" placeholder="Subject" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                    
+                    <div id="formMessage" class="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Thrived<span>Kappera</span></div>
+                <p class="footer-tagline">Computer Science Graduate | Java Full Stack Developer | Cloud Certified</p>
+                
+                <div class="footer-social">
+                    <a href="https://github.com/Thrived56" target="_blank" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:kapperathrived2@gmail.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:+918688782880" aria-label="Phone">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#education">Education</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                
+                <p class="footer-copyright">© <span id="currentYear">2024</span> Thrived Kappera. All Rights Reserved.</p>
+                
+                <div class="footer-badges">
+                    <span class="badge">Java Developer</span>
+                    <span class="badge">Google Cloud Certified</span>
+                    <span class="badge">Azure Fundamentals</span>
+                    <span class="badge">Full Stack</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Details Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Project Details</h3>
+                <button class="modal-close" id="modalClose">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="modalContent">
+                    <!-- Dynamic content will be inserted here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
